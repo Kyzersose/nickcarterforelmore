@@ -8,3 +8,6 @@ This site was built by Manus, an AI website builder, and the output is a compile
 HTML, CSS, and JS hosted via AWS S3 and Cloudflare
 
 # TODO
+1. Create test branch
+2. Create a github site off test
+3. Create CCT CNAME
