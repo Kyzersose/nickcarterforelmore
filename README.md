@@ -8,5 +8,3 @@ This site was built by Manus, an AI website builder, and the output is a compile
 HTML, CSS, and JS hosted via AWS S3 and Cloudflare
 
 # TODO
-1. Center The Office content
-2. Compare the rest of the site
